@@ -30,8 +30,8 @@ class Game:
     def __init__(self, root):
         self.root = root
         root.title('Крестики-нолики')
-        root.geometry('420x560')
-        root.minsize(360, 500)
+        root.geometry('420x700')
+        root.minsize(420, 700)
         root.configure(bg='#101b2d')
         self.board = [''] * 9
         self.finished = False
